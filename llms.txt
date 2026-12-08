@@ -1,0 +1,29 @@
+# Vigor Titan Routine Guide
+
+> Independent daily-routine guide for Vigor Titan, a men's vitality gummy; affiliate-supported and separate from the maker and sellers. Facts checked 8 December 2026.
+
+## Key facts
+- One gummy daily, with or without food; 30 gummies per bottle.
+- Vendor publishes no allergen statement.
+- Ordered online from the vendor's site.
+- Refunds: 60 days from purchase; contact support before returning; buyer pays postage.
+- We found no clinical trial on the finished gummy.
+- Label lines (per serving): Ashwagandha Root; Horny Goat Weed (Epimedium); L-Arginine HCl; Panax Ginseng; Maca Root Extract; Grape Seed Extract; Tribulus Terrestris; Beet Root Powder; Zinc + Vitamin D3
+- Prices per order page: Two-Month Routine $79/bottle, total $158 (Shipping added), Six-Month Routine $49/bottle, total $294 (Shipping is free), Three-Month Routine $69/bottle, total $207 (Shipping is free)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://vigortitan-us.vercel.app/): overview and product information
+- [Benefits](https://vigortitan-us.vercel.app/#benefits)
+- [How It Works](https://vigortitan-us.vercel.app/#how-it-works)
+- [Ingredients](https://vigortitan-us.vercel.app/#ingredients)
+- [Pricing](https://vigortitan-us.vercel.app/#pricing)
+- [FAQ](https://vigortitan-us.vercel.app/#faqs)
+- [Sources](https://vigortitan-us.vercel.app/#sources): educational resources
+- [Privacy Policy](https://vigortitan-us.vercel.app/privacy-policy/)
+- [Terms of Use](https://vigortitan-us.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://vigortitan-us.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://vigortitan-us.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://vigortitan-us.vercel.app/shipping-policy/)
+- [Refund Policy](https://vigortitan-us.vercel.app/refund-policy/)
